@@ -14,7 +14,9 @@ the GOG release (version 1.06).
 - Menus, the travel map and other 2D screens scaled to the full screen height at 4:3; the travel
   map no longer goes black at widescreen resolutions.
 - Cutscenes kept at 4:3, as made.
-- The spyglass no longer hides your own ship.
+- Using the spyglass would cause the game engine to cull certain polygons to save on system
+  resources. Enabling widescreen support made this more obvious, and it has been disabled, as it's
+  no longer needed.
 - Fast travel at sea fades smoothly to black and back, without letterbox bars.
 - Voice cues at scene changes ("Hide your daughters, the captain's in port!") are heard in full.
 - The logo movie shows again, and the game's fonts are included.

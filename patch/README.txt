@@ -13,8 +13,9 @@ What it does
 - Runs the game at your desktop resolution, through dgVoodoo 2 (included).
 - Widescreen 3D: on screens wider than 4:3 you see more at the sides rather than losing
   picture at the top and bottom ("Hor+").
-- Spyglass zoom no longer makes your own ship and the water close to it disappear (the
-  original game did this at any resolution).
+- Using the spyglass would cause the game engine to cull certain polygons to save on system
+  resources. Enabling widescreen support made this more obvious, and it has been disabled, as
+  it's no longer needed.
 - Cutscenes stay framed as they were made (4:3, with black bars at the sides). Widening them
   shows the edges of the cutscene sets.
 - Fast travel at sea fades smoothly to black and back, at the game's own pace, without the
@@ -78,7 +79,7 @@ sdfix.ini, in the Sea Dogs folder, has the options, each explained in the file:
 
 - [view] horplus     the widescreen 3D view (1), or the original crop (0)
 - [view] cutscenes   4:3 (as made) or wide
-- [view] spyglass    1 keeps your ship visible when zoomed in; 0 is the original behaviour
+- [view] spyglass    1 turns off the spyglass's culling; 0 is the original behaviour
 - [view] fades       1 makes fast travel fade smoothly to black and back; 0 is the original
 - [view] travelbars  0 drops fast travel's letterbox bars; 1 keeps them
 - [sound] cues       1 lets scene-change voice cues play in full; 0 is the original behaviour
@@ -130,10 +131,11 @@ Display and running
   so the height stays as it was at 4:3 and you see more at the sides.
 - Cutscenes kept at 4:3, with black bars at the sides ([view] cutscenes).
   Why: they were made for 4:3. Widened, they show the edges of the cutscene sets.
-- The spyglass no longer hides your own ship ([view] spyglass).
-  Why: zooming in moved the game's near clipping plane (where 3D drawing starts) further
-  out, which cut away your ship and the water near it. The original game did this at any
-  resolution. The fix keeps the unzoomed near plane while zoomed.
+- The spyglass's culling is disabled ([view] spyglass).
+  Why: using the spyglass would cause the game engine to cull certain polygons to save on
+  system resources. Enabling widescreen support made this more obvious, and it has been
+  disabled, as it's no longer needed. (Zooming in moved the near clipping plane, where 3D
+  drawing starts, further out; the fix keeps the unzoomed one while zoomed.)
 - Menus, the travel map and other 2D screens scaled to the full screen height, at 4:3 and
   centred ([ui] width/height).
   Why: the game draws them at a fixed size in pixels, in the top-left corner, so at high
