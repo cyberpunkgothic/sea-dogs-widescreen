@@ -19,7 +19,8 @@ the GOG release (version 1.06).
   no longer needed.
 - Fast travel at sea fades smoothly to black and back, without letterbox bars.
 - Voice cues at scene changes ("Hide your daughters, the captain's in port!") are heard in full.
-- The logo movie shows again, and the game's fonts are included.
+- The game's fonts are included, and the logo movie still shows under dgVoodoo (which otherwise
+  turns it black).
 - Text fixes across the game, five corrected ship descriptions, and five broken conversation lines.
 - Quest fixes: two payments that were never taken, a quest script the game couldn't read, and a
   letter that never appeared.

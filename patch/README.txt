@@ -28,7 +28,8 @@ What it does
   full screen height, instead of sitting small in the top-left corner. The travel map no
   longer goes black or breaks at widescreen resolutions. The mouse works on all of them.
 - The main menu's 3D pointer is the right size again.
-- The Akella logo movie at start-up is shown (it came out black on modern systems).
+- The Akella logo movie at start-up is still shown: running the game through dgVoodoo would
+  otherwise turn it black.
 - The game's three fonts are included and loaded automatically, so you don't need the CD or
   to install them into Windows. (The original game looked for them on the CD.)
 - Corrected descriptions for five ships, which were misspelt, cut off or mixed up with other
@@ -145,10 +146,10 @@ Display and running
 - The main menu's 3D pointer is the right size.
   Why: the game sizes it from the real screen width, while the menu around it is drawn at
   4:3 size and scaled up, so it came out about 2.3 times too big.
-- The Akella logo movie is shown at start-up ([movies] skip).
-  Why: the game plays it through Windows' MCI, which draws it in a way a full-screen
-  DirectDraw display never shows, so it came out black. The fix draws the movie's frames
-  itself.
+- The fix draws the Akella logo movie itself ([movies] skip).
+  Why: this isn't a bug in the original game, but one the fix would otherwise bring in. The
+  game plays the movie through Windows' MCI, which draws it straight to the window. Under
+  dgVoodoo's full-screen display that never shows, so the movie came out black.
 - The game's three fonts are included (sdfix\fonts).
   Why: the game expects them on the CD or installed in Windows. The fix loads them for the
   game alone while it runs, so nothing is installed into Windows.
