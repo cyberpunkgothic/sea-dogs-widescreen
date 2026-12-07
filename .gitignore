@@ -1,0 +1,18 @@
+# game copies (the game's own files: never published)
+/game-original/
+/game-test/
+/game-dist/
+# made from the game's files, or third-party: they go in the release zip only
+/patch/RESOURCE/
+/patch/ships/
+/patch/fonts/
+/tools/dgVoodoo2/
+/tools/innoextract/
+# build output and scratch
+/dist/
+/.tmp/
+/proxy/obj/
+/proxy/*.dll
+/proxy/*.exp
+/proxy/*.lib
+__pycache__/
