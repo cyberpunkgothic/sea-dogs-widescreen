@@ -1,7 +1,7 @@
 # Sea Dogs (GOG 1.06): text audit
 
 Checked by `tools/audit_text.py` (read-only; full output in `.tmp/audit/report.txt`), then by hand.
-Status: all fixes below applied by `tools/apply_text_fixes.py` (user approved; nbarka left as is).
+Status: all fixes below applied by `tools/apply_text_fixes.py` (the developer approved; nbarka left as is).
 Paths are under `RESOURCE/`. Dialogue text fixes go in `INI/DIALOGS/*.d`, because the game copies
 that text over `DIALOGS/*.d` at start-up.
 
@@ -55,7 +55,7 @@ Left alone:
 - warship: versitile
 - abrig: double space
 
-The user's own wargalleon.txt also has "accomodate". It's his text, so I'll only fix it if he says so.
+The developer's own wargalleon.txt also has "accomodate". It's his text, so I'll only fix it if he says so.
 
 **Other item text**
 

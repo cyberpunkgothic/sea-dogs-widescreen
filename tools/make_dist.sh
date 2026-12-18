@@ -1,6 +1,6 @@
 #!/bin/sh
 # Assembles the release folder dist/sdfix-1.0/ (and a zip of it) from the built proxy, the patch
-# files, dgVoodoo 2 (unmodified) and the user's ship description fixes.
+# files, dgVoodoo 2 (unmodified) and the developer's ship description fixes.
 # Run from Git Bash after proxy/build.bat.
 set -e
 cd "$(dirname "$0")/.."
@@ -17,7 +17,7 @@ cp "$DGV/MS/x86/DDraw.dll" "$OUT/sdfix/dgVoodoo/dgddraw.dll"
 cp "$DGV/MS/x86/D3DImm.dll" "$OUT/"
 sed 's/^dgVoodooWatermark\( *\)= true/dgVoodooWatermark\1= false/' "$DGV/dgVoodoo.conf" > "$OUT/dgVoodoo.conf"
 cp patch/fonts/*.ttf "$OUT/sdfix/fonts/"
-# the text fixes (made by tools/apply_text_fixes.py), then the user's rewritten ship texts
+# the text fixes (made by tools/apply_text_fixes.py), then the developer's rewritten ship texts
 [ -d patch/RESOURCE ] || { echo "patch/RESOURCE missing: run tools/apply_text_fixes.py"; exit 1; }
 cp -r patch/RESOURCE/. "$OUT/RESOURCE/"
 for f in barque fgaleon nfgaleon wargalleon; do
